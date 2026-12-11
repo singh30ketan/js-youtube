@@ -22,15 +22,39 @@
 
 
 
-const heroes=["ironman", "hulk", "captain america"];  //arrays
-//objects
-const user ={name: "ketan",
-    age: 22,
-    email: "singh30ketangmail.com"
+// const heroes=["ironman", "hulk", "captain america"];  //arrays
+// //objects
+// const user ={name: "ketan",
+//     age: 22,
+//     email: "singh30ketangmail.com"
+// }
+
+// console.log(user.name)
+
+// const myfunciton = function(){console.log("hello world")};  //function
+
+// console.log(typeof heroes); //undefined
+
+///////////////////////////////////////////////stack and heap memory//////////////////////////////////////////
+//stack memory (primitve types), heap memory(non -primitive types)
+
+let myname="ketan"; //stored in stack memory
+let anothername=myname;
+myname="singh"; //changing the value of myname will not affect anothername because primitive types are stored in stack memory
+console.log(anothername);
+console.log(myname);
+
+
+let userone ={
+    name:"ketan singh",
+    email:"singh30ketan@gmail.com"
 }
 
-console.log(user.name)
+let usertwo=userone;
 
-const myfunciton = function(){console.log("hello world")};  //function
+usertwo.name="anridh randev";
 
-console.log(typeof heroes); //undefined
+console.log(userone.name);
+console.log(usertwo.name);
+
+//this all happens because of a single refrence from heap memory used for non primitive type datatypes
